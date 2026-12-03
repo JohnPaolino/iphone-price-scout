@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-03T06:51:47Z",
+  "checked_at": "2026-12-03T08:31:39Z",
   "market": "Italy",
   "currency": "EUR",
   "source": "Independent public comparisons + retailer pages + optional Serper",
-  "success_count": 5,
-  "error_count": 2,
+  "success_count": 6,
+  "error_count": 1,
   "errors": [],
   "variants": {
     "pro-256gb": {
       "model": "Pro",
       "storage": "256GB",
       "status": "ok",
-      "checked_at": "2026-12-03T06:51:47Z",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-256gb",
@@ -66,7 +66,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -83,11 +83,11 @@
           "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-256gb-arancione-cosmico/252011576.html",
           "trust": "trusted_retailer",
           "link_quality": "direct",
-          "price_status": "historical_price",
+          "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-02T23:57:25Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
-          "stale": true
+          "stale": false
         },
         {
           "variant_id": "pro-256gb",
@@ -178,7 +178,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-03T06:51:47Z",
+        "observed_at": "2026-12-03T08:31:39Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -188,7 +188,7 @@
       "model": "Pro",
       "storage": "512GB",
       "status": "ok",
-      "checked_at": "2026-12-03T06:51:47Z",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-512gb",
@@ -224,7 +224,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -281,7 +281,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-03T06:51:47Z",
+        "observed_at": "2026-12-03T08:31:39Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -291,7 +291,7 @@
       "model": "Pro",
       "storage": "1TB",
       "status": "ok",
-      "checked_at": "2026-12-03T06:51:47Z",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-1tb",
@@ -382,11 +382,11 @@
           "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-1tb-arancione-cosmico/252011582.html",
           "trust": "trusted_retailer",
           "link_quality": "direct",
-          "price_status": "historical_price",
+          "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-02T23:57:25Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
-          "stale": true
+          "stale": false
         },
         {
           "variant_id": "pro-1tb",
@@ -403,7 +403,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -485,18 +485,18 @@
         "variant_id": "pro-1tb",
         "model": "Pro",
         "storage": "1TB",
-        "title": "Apple iPhone 17 Pro 1TB Argento - Unieuro",
-        "merchant": "Unieuro",
+        "title": "APPLE - iPhone 17 Pro 1TB-Arancione Cosmico - Euronics",
+        "merchant": "Euronics",
         "price_eur": 1699.0,
         "shipping_eur": null,
         "total_eur": null,
         "shipping_known": false,
-        "link": "https://www.unieuro.it/online/iPhone/iPhone-17-Pro-1TB-Argento-pidILIIPHONE17PRO1TBS?srsltid=AYCX9vKCCN0sAsEZV-HgGHBzeiF1P1r1R5F8ExxjlYKS-PmPMAExKgMg",
+        "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-1tb-arancione-cosmico/252011582.html",
         "trust": "trusted_retailer",
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-03T06:51:47Z",
+        "observed_at": "2026-12-03T08:31:39Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -506,7 +506,7 @@
       "model": "Pro Max",
       "storage": "256GB",
       "status": "ok",
-      "checked_at": "2026-12-03T06:51:47Z",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-max-256gb",
@@ -540,11 +540,11 @@
           "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-max-256gb-blu-profondo/252011543.html",
           "trust": "trusted_retailer",
           "link_quality": "direct",
-          "price_status": "historical_price",
+          "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-02T23:57:25Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
-          "stale": true
+          "stale": false
         },
         {
           "variant_id": "pro-max-256gb",
@@ -561,7 +561,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -625,18 +625,18 @@
         "variant_id": "pro-max-256gb",
         "model": "Pro Max",
         "storage": "256GB",
-        "title": "Apple iPhone 17 Pro Max 256GB Argento",
-        "merchant": "Unieuro",
+        "title": "APPLE - iPhone 17 Pro Max 256GB-Blu Profondo - Euronics",
+        "merchant": "Euronics",
         "price_eur": 1329.0,
         "shipping_eur": null,
         "total_eur": null,
         "shipping_known": false,
-        "link": "https://www.unieuro.it/online/iPhone/iPhone-17-Pro-Max-256GB-Argento-pidAPLIPHONE17PMAX256S?srsltid=AYCX9vKdFCT2Jado3sL8WPswBCR-O9xjeXpabRbj9XxHGFi4mGzAQP00",
+        "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-max-256gb-blu-profondo/252011543.html",
         "trust": "trusted_retailer",
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-03T06:51:47Z",
+        "observed_at": "2026-12-03T08:31:39Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -645,8 +645,8 @@
     "pro-max-512gb": {
       "model": "Pro Max",
       "storage": "512GB",
-      "status": "stale",
-      "checked_at": "2026-12-02T23:57:25Z",
+      "status": "ok",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-max-512gb",
@@ -661,11 +661,11 @@
           "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-max-512gb-blu-profondo/252011546.html",
           "trust": "trusted_retailer",
           "link_quality": "direct",
-          "price_status": "historical_price",
+          "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-02T23:57:25Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
-          "stale": true
+          "stale": false
         },
         {
           "variant_id": "pro-max-512gb",
@@ -763,7 +763,25 @@
         }
       ],
       "results_checked": 6,
-      "best_trusted": null,
+      "best_trusted": {
+        "variant_id": "pro-max-512gb",
+        "model": "Pro Max",
+        "storage": "512GB",
+        "title": "APPLE - iPhone 17 Pro Max 512GB-Blu Profondo",
+        "merchant": "Euronics",
+        "price_eur": 1559.0,
+        "shipping_eur": null,
+        "total_eur": null,
+        "shipping_known": false,
+        "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-max-512gb-blu-profondo/252011546.html",
+        "trust": "trusted_retailer",
+        "link_quality": "direct",
+        "price_status": "retailer_page_price",
+        "condition": "not_declared_refurbished",
+        "observed_at": "2026-12-03T08:31:39Z",
+        "provider": "retailer_page",
+        "stale": false
+      },
       "best_review": null
     },
     "pro-max-1tb": {
@@ -818,7 +836,7 @@
       "model": "Pro Max",
       "storage": "2TB",
       "status": "ok",
-      "checked_at": "2026-12-03T06:51:47Z",
+      "checked_at": "2026-12-03T08:31:39Z",
       "offers": [
         {
           "variant_id": "pro-max-2tb",
@@ -854,7 +872,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -873,7 +891,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-03T06:51:47Z",
+          "observed_at": "2026-12-03T08:31:39Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -1039,7 +1057,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-03T06:51:47Z",
+        "observed_at": "2026-12-03T08:31:39Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -1048,7 +1066,7 @@
   },
   "health": {
     "status": "degraded",
-    "live_prices": 6,
+    "live_prices": 10,
     "sources": {
       "keepa": {
         "status": "skipped",
@@ -1083,16 +1101,16 @@
         ]
       },
       "serper_shopping": {
-        "status": "skipped",
-        "reason": "Hourly paid search disabled on interim check"
+        "status": "error",
+        "reason": "Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
       },
       "serpapi_shopping": {
         "status": "skipped",
-        "reason": "Hourly paid search disabled on interim check"
+        "reason": "Optional SERPAPI_API_KEY not configured"
       }
     },
     "alerts_configured": false,
-    "alerts_found": 5,
+    "alerts_found": 6,
     "alerts_sent": 0,
     "notes": "Stale prices and comparison quotes are not confirmed checkout prices."
   },
