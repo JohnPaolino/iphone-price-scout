@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T02:17:55Z",
+  "checked_at": "2026-12-04T02:46:36Z",
   "market": "Italy",
   "currency": "EUR",
   "source": "Independent public comparisons + retailer pages + optional Serper",
@@ -11,7 +11,7 @@
       "model": "Pro",
       "storage": "256GB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-256gb",
@@ -66,7 +66,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -85,7 +85,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -178,7 +178,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -188,7 +188,7 @@
       "model": "Pro",
       "storage": "512GB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-512gb",
@@ -224,7 +224,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -281,7 +281,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -291,7 +291,7 @@
       "model": "Pro",
       "storage": "1TB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-1tb",
@@ -373,25 +373,6 @@
           "variant_id": "pro-1tb",
           "model": "Pro",
           "storage": "1TB",
-          "title": "APPLE - iPhone 17 Pro 1TB-Arancione Cosmico - Euronics",
-          "merchant": "Euronics",
-          "price_eur": 1699.0,
-          "shipping_eur": null,
-          "total_eur": null,
-          "shipping_known": false,
-          "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-1tb-arancione-cosmico/252011582.html",
-          "trust": "trusted_retailer",
-          "link_quality": "direct",
-          "price_status": "retailer_page_price",
-          "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
-          "provider": "retailer_page",
-          "stale": false
-        },
-        {
-          "variant_id": "pro-1tb",
-          "model": "Pro",
-          "storage": "1TB",
           "title": "Apple iPhone 17 Pro 1TB Argento - Unieuro",
           "merchant": "Unieuro",
           "price_eur": 1699.0,
@@ -406,6 +387,25 @@
           "observed_at": "2026-12-03T22:28:28Z",
           "provider": "retailer_page",
           "stale": true
+        },
+        {
+          "variant_id": "pro-1tb",
+          "model": "Pro",
+          "storage": "1TB",
+          "title": "APPLE - iPhone 17 Pro 1TB-Arancione Cosmico - Euronics",
+          "merchant": "Euronics",
+          "price_eur": 1730.0,
+          "shipping_eur": null,
+          "total_eur": null,
+          "shipping_known": false,
+          "link": "https://www.euronics.it/telefonia/smartphone-e-cellulari/iphone/apple---iphone-17-pro-1tb-arancione-cosmico/252011582.html",
+          "trust": "trusted_retailer",
+          "link_quality": "direct",
+          "price_status": "retailer_page_price",
+          "condition": "not_declared_refurbished",
+          "observed_at": "2026-12-04T02:46:36Z",
+          "provider": "retailer_page",
+          "stale": false
         },
         {
           "variant_id": "pro-1tb",
@@ -487,7 +487,7 @@
         "storage": "1TB",
         "title": "APPLE - iPhone 17 Pro 1TB-Arancione Cosmico - Euronics",
         "merchant": "Euronics",
-        "price_eur": 1699.0,
+        "price_eur": 1730.0,
         "shipping_eur": null,
         "total_eur": null,
         "shipping_known": false,
@@ -496,7 +496,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -506,7 +506,7 @@
       "model": "Pro Max",
       "storage": "256GB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-max-256gb",
@@ -542,7 +542,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -636,7 +636,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -646,7 +646,7 @@
       "model": "Pro Max",
       "storage": "512GB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-max-512gb",
@@ -663,7 +663,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -778,7 +778,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -836,7 +836,7 @@
       "model": "Pro Max",
       "storage": "2TB",
       "status": "ok",
-      "checked_at": "2026-12-04T02:17:55Z",
+      "checked_at": "2026-12-04T02:46:36Z",
       "offers": [
         {
           "variant_id": "pro-max-2tb",
@@ -891,7 +891,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -910,7 +910,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-04T02:17:55Z",
+          "observed_at": "2026-12-04T02:46:36Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -1057,7 +1057,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-04T02:17:55Z",
+        "observed_at": "2026-12-04T02:46:36Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -1101,12 +1101,12 @@
         ]
       },
       "serper_shopping": {
-        "status": "error",
-        "reason": "Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
+        "status": "skipped",
+        "reason": "Hourly paid search disabled on interim check"
       },
       "serpapi_shopping": {
         "status": "skipped",
-        "reason": "Optional SERPAPI_API_KEY not configured"
+        "reason": "Hourly paid search disabled on interim check"
       }
     },
     "alerts_configured": false,
