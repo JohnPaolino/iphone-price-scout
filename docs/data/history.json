@@ -2484,6 +2484,11 @@
       "at": "2026-12-06T02:40:59Z",
       "merchant": "Unieuro",
       "price_eur": 1129.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
+      "merchant": "Euronics",
+      "price_eur": 1199.0
     }
   ],
   "pro-512gb": [
@@ -4924,6 +4929,11 @@
     },
     {
       "at": "2026-12-06T02:40:59Z",
+      "merchant": "Unieuro",
+      "price_eur": 1429.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
       "merchant": "Unieuro",
       "price_eur": 1429.0
     }
@@ -7406,6 +7416,11 @@
     },
     {
       "at": "2026-12-06T02:40:59Z",
+      "merchant": "Unieuro",
+      "price_eur": 1699.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
       "merchant": "Unieuro",
       "price_eur": 1699.0
     }
@@ -9895,6 +9910,11 @@
       "at": "2026-12-06T02:40:59Z",
       "merchant": "Euronics",
       "price_eur": 1329.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
+      "merchant": "Euronics",
+      "price_eur": 1329.0
     }
   ],
   "pro-max-512gb": [
@@ -12100,6 +12120,11 @@
     },
     {
       "at": "2026-12-06T02:40:59Z",
+      "merchant": "Euronics",
+      "price_eur": 1559.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
       "merchant": "Euronics",
       "price_eur": 1559.0
     }
@@ -14814,6 +14839,11 @@
     },
     {
       "at": "2026-12-06T02:40:59Z",
+      "merchant": "Unieuro",
+      "price_eur": 2279.0
+    },
+    {
+      "at": "2026-12-06T02:54:55Z",
       "merchant": "Unieuro",
       "price_eur": 2279.0
     }
