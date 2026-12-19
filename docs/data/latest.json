@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T04:57:01Z",
+  "checked_at": "2026-12-19T05:39:12Z",
   "market": "Italy",
   "currency": "EUR",
   "source": "Independent public comparisons + retailer pages + optional Serper",
@@ -255,7 +255,7 @@
       "model": "Pro",
       "storage": "1TB",
       "status": "ok",
-      "checked_at": "2026-12-19T04:57:01Z",
+      "checked_at": "2026-12-19T05:39:12Z",
       "offers": [
         {
           "variant_id": "pro-1tb",
@@ -367,7 +367,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-19T04:57:01Z",
+          "observed_at": "2026-12-19T05:39:12Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -460,7 +460,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-19T04:57:01Z",
+        "observed_at": "2026-12-19T05:39:12Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -592,7 +592,7 @@
       "model": "Pro Max",
       "storage": "512GB",
       "status": "ok",
-      "checked_at": "2026-12-19T04:57:01Z",
+      "checked_at": "2026-12-19T05:39:12Z",
       "offers": [
         {
           "variant_id": "pro-max-512gb",
@@ -609,7 +609,7 @@
           "link_quality": "direct",
           "price_status": "retailer_page_price",
           "condition": "not_declared_refurbished",
-          "observed_at": "2026-12-19T04:57:01Z",
+          "observed_at": "2026-12-19T05:39:12Z",
           "provider": "retailer_page",
           "stale": false
         },
@@ -724,7 +724,7 @@
         "link_quality": "direct",
         "price_status": "retailer_page_price",
         "condition": "not_declared_refurbished",
-        "observed_at": "2026-12-19T04:57:01Z",
+        "observed_at": "2026-12-19T05:39:12Z",
         "provider": "retailer_page",
         "stale": false
       },
@@ -1029,12 +1029,12 @@
         ]
       },
       "serper_shopping": {
-        "status": "skipped",
-        "reason": "Hourly paid search disabled on interim check"
+        "status": "error",
+        "reason": "Serper HTTP 400: {\"message\":\"Not enough credits\",\"statusCode\":400}"
       },
       "serpapi_shopping": {
         "status": "skipped",
-        "reason": "Hourly paid search disabled on interim check"
+        "reason": "Optional SERPAPI_API_KEY not configured"
       }
     },
     "alerts_configured": false,
