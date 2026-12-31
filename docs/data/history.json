@@ -10911,6 +10911,11 @@
       "at": "2026-12-31T14:57:06Z",
       "merchant": "Unieuro",
       "price_eur": 1399.0
+    },
+    {
+      "at": "2026-12-31T18:37:22Z",
+      "merchant": "Unieuro",
+      "price_eur": 1399.0
     }
   ],
   "pro-1tb": [
@@ -16488,6 +16493,11 @@
       "at": "2026-12-31T14:57:06Z",
       "merchant": "Euronics",
       "price_eur": 1549.0
+    },
+    {
+      "at": "2026-12-31T18:37:22Z",
+      "merchant": "Euronics",
+      "price_eur": 1549.0
     }
   ],
   "pro-max-256gb": [
@@ -22010,6 +22020,11 @@
       "at": "2026-12-31T14:57:06Z",
       "merchant": "Unieuro",
       "price_eur": 1299.0
+    },
+    {
+      "at": "2026-12-31T18:37:22Z",
+      "merchant": "Unieuro",
+      "price_eur": 1299.0
     }
   ],
   "pro-max-512gb": [
@@ -27310,6 +27325,11 @@
     },
     {
       "at": "2026-12-31T14:57:06Z",
+      "merchant": "Euronics",
+      "price_eur": 1559.0
+    },
+    {
+      "at": "2026-12-31T18:37:22Z",
       "merchant": "Euronics",
       "price_eur": 1559.0
     }
@@ -33069,6 +33089,11 @@
     },
     {
       "at": "2026-12-31T14:57:06Z",
+      "merchant": "Unieuro",
+      "price_eur": 2199.0
+    },
+    {
+      "at": "2026-12-31T18:37:22Z",
       "merchant": "Unieuro",
       "price_eur": 2199.0
     }
